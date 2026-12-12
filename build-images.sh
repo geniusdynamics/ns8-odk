@@ -9,7 +9,7 @@ tag=${IMAGETAG:-latest}
 central_version=v2026.3.2
 frontend_version=v2026.3.1
 postgres_image=docker.io/library/postgres:14.25
-redis_image=library/redis:8.12.2
+redis_image=docker.io/library/redis:8.12.2
 pyxform_image=ghcr.io/getodk/pyxform-http:v4.5.0
 images=("$repobase/odk-service" "$repobase/odk-nginx" "$repobase/odk-enketo" "$repobase/odk")
 
